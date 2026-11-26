@@ -219,7 +219,7 @@ MonoBehaviour:
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 44120f21dbf4c714ebc3b2a8026dea10, type: 3}
+  m_Model: {fileID: 5022602860645237092, guid: 81231efb31afd10409f7997f6939a1ff, type: 3}
   m_InferenceDevice: 0
   m_BehaviorType: 2
   m_BehaviorName: MoveToTarget
@@ -806,7 +806,7 @@ MonoBehaviour:
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 44120f21dbf4c714ebc3b2a8026dea10, type: 3}
+  m_Model: {fileID: 5022602860645237092, guid: 81231efb31afd10409f7997f6939a1ff, type: 3}
   m_InferenceDevice: 0
   m_BehaviorType: 2
   m_BehaviorName: MoveToTarget
@@ -943,10 +943,10 @@ PrefabInstance:
     - target: {fileID: 2509285196832478477, guid: fd0e067cbcfc6dc40bedbd2b6ec4ec62, type: 3}
       propertyPath: m_Model
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 5022602860645237092, guid: 81231efb31afd10409f7997f6939a1ff, type: 3}
     - target: {fileID: 2509285196832478477, guid: fd0e067cbcfc6dc40bedbd2b6ec4ec62, type: 3}
       propertyPath: m_BehaviorType
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2509285196832478477, guid: fd0e067cbcfc6dc40bedbd2b6ec4ec62, type: 3}
       propertyPath: m_BrainParameters.VectorObservationSize
